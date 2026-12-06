@@ -1,0 +1,6 @@
+{
+  "name": "PITAC Regional Centre Karachi — Industrial & AI Training Portal",
+  "description": "Official training portal for Pakistan Industrial Technical Assistance Centre (PITAC) Regional Centre Karachi, Ministry of Industries & Production, Government of Pakistan. 300+ engineering, AI, automation, CAD/CAM, management, and IT programs led by Regional Centre Incharge Tamsil Anwar Baloch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
