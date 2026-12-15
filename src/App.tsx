@@ -6,6 +6,7 @@ import { CourseDetailModal } from './components/CourseDetailModal';
 import { Header } from './components/Header';
 import { HeroSection } from './components/HeroSection';
 import { RegistrationForm } from './components/RegistrationForm';
+import { VisionMissionSection } from './components/VisionMissionSection';
 import { WelcomeModal } from './components/WelcomeModal';
 import { ALL_COURSES } from './data/courses';
 import { Course } from './types/portal';
@@ -49,6 +50,8 @@ export default function App() {
           onOpenAiTools={() => setAiToolsOpen(true)}
           onOpenWelcome={() => setWelcomeOpen(true)}
         />
+
+        <VisionMissionSection />
 
         <CourseCatalog onSelectCourse={(course) => setActiveCourseModal(course)} />
 

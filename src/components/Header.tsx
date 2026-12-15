@@ -7,6 +7,7 @@ interface HeaderProps {
 }
 
 const NAV_LINKS = [
+  { label: 'Vision & Plan', href: '#vision-mission' },
   { label: 'Programs', href: '#courses' },
   { label: 'Admissions', href: '#registration-form' },
   { label: 'Campus', href: '#campus-leadership' },

@@ -130,6 +130,11 @@ export function CampusAndFooter({ onOpenAiTools }: CampusAndFooterProps) {
               <div className="font-semibold text-white">Portal Navigation</div>
               <ul className="space-y-2 text-slate-400">
                 <li>
+                  <a href="#vision-mission" className="hover:text-white transition-colors">
+                    Vision, Mission &amp; Strategic Plan
+                  </a>
+                </li>
+                <li>
                   <a href="#courses" className="hover:text-white transition-colors">
                     Course Catalog (312 Programs)
                   </a>
